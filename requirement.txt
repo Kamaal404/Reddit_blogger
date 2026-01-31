@@ -1,0 +1,19 @@
+tldextract
+python-whois
+langchain
+langchain-community
+langchain-openai
+openai>=1.0.0
+pydantic
+duckduckgo-search
+streamlit
+whoisit
+praw
+python-dotenv
+# Security-pinned dependencies to address vulnerabilities
+aiohttp>=3.10.11
+anyio>=4.4.0
+certifi>=2024.7.4
+requests>=2.32.2
+urllib3>=2.2.2
+zipp>=3.19.1
